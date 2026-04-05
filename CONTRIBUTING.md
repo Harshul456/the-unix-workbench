@@ -1,22 +1,18 @@
-# Contributing to The Unix Workbench
+# Contributing
 
-Contributions from anyone are welcome to this book! Please note that this
-project is released with a [Contributor Code of Conduct](CONDUCT.md). By 
-participating in this project you agree to abide by its terms.
+Thank you for your interest in contributing to this project!
 
-## How to Contribute
+## How to contribute
 
-First fork this repository and then clone your fork. Please only make changes
-to the `.md` and `.Rmd` files in the root of this directory. Once you've added,
-committed, and pushed your changes you should
-[submit a pull request](https://github.com/seankross/the-unix-workbench/compare/).
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b my-feature`
+3. Make your changes and commit them: `git commit -m "Description of change"`
+4. Push to your fork: `git push origin my-feature`
+5. Open a Pull Request on GitHub.
 
-If you're new to Git and GitHub you should read the
-[chapter of this book](http://seankross.com/the-unix-workbench/git-and-github.html)
-which explains how to use both.
+## Code style
+- Use clear, descriptive commit messages.
+- Keep pull requests focused on a single change.
 
-## Adding Your Name to the Guestbook
-
-You are strongly encouraged to add your name to `guestbook.md` via pull request 
-after reading the Git and GitHub section of this book. If you would like to
-add other edits to the book, please make them in a separate pull request.
+## Reporting issues
+Please open an issue on GitHub with a clear description of the problem.
